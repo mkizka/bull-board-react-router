@@ -9,7 +9,7 @@
   },
   "author": "mkizka",
   "license": "MIT",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -40,10 +40,10 @@
     "@tsconfig/node-lts": "26.0.1",
     "@tsconfig/strictest": "2.0.9",
     "@types/ejs": "3.1.5",
-    "@types/node": "26.6.6",
-    "eslint": "10.15.0",
+    "@types/node": "26.6.11",
+    "eslint": "10.16.0",
     "husky": "9.1.7",
-    "lint-staged": "17.6.2",
+    "lint-staged": "17.6.3",
     "np": "12.1.1",
     "prettier": "3.10.1",
     "prettier-plugin-pkg": "0.22.1",
