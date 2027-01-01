@@ -9,7 +9,7 @@
   },
   "author": "mkizka",
   "license": "MIT",
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.31.0",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -43,7 +43,7 @@
     "@types/node": "26.6.12",
     "eslint": "10.17.0",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "np": "12.1.1",
     "prettier": "3.10.3",
     "prettier-plugin-pkg": "0.22.1",
